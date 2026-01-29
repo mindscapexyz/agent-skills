@@ -8,3 +8,6 @@ TBD
 ```
 npx skills add mindscapexyz/agent-skills
 ```
+
+# More resources
+Refer https://skills.sh/
